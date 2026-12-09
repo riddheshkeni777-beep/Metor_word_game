@@ -24,7 +24,7 @@ import java.util.List;
 import java.util.Random;
 
 /**
- * Core game loop, input handling, and custom 2D Swing renderer for Typing Meteor Defense.
+ * Core game loop, input handling, and custom 2D Swing renderer for Wordfall.
  */
 public class GamePanel extends JPanel implements ActionListener {
 
@@ -728,7 +728,7 @@ public class GamePanel extends JPanel implements ActionListener {
         g2.setColor(new Color(8, 12, 24, 175));
         g2.fillRect(0, 0, WIDTH, HEIGHT);
 
-        drawCenteredText(g2, "TYPING METEOR DEFENSE", titleFont, new Color(105, 255, 180), 95);
+        drawCenteredText(g2, "WORDFALL", titleFont, new Color(105, 255, 180), 95);
         drawCenteredText(g2, wordBank.getTotalWordCount() + " words across 4 tiers - speed & vocabulary scale each wave!", bodyFont, new Color(210, 225, 245), 132);
 
         // Difficulty selector buttons

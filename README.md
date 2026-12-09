@@ -1,4 +1,4 @@
-# Typing Meteor Defense
+# Wordfall
 
 ![Java](https://img.shields.io/badge/Java-8%2B-orange?style=flat-square)
 ![GUI](https://img.shields.io/badge/UI-Java%20Swing-blue?style=flat-square)

@@ -4,14 +4,14 @@ import javax.swing.JFrame;
 import javax.swing.SwingUtilities;
 
 /**
- * Entry point for Typing Meteor Defense.
+ * Entry point for Wordfall.
  */
 public class Main {
     public static void main(String[] args) {
         SwingUtilities.invokeLater(new Runnable() {
             @Override
             public void run() {
-                JFrame frame = new JFrame("Typing Meteor Defense");
+                JFrame frame = new JFrame("Wordfall");
                 frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
                 frame.setResizable(false);
 

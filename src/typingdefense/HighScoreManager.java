@@ -91,7 +91,7 @@ public class HighScoreManager {
         FileOutputStream out = null;
         try {
             out = new FileOutputStream(FILE_NAME);
-            props.store(out, "Typing Meteor Defense Records");
+            props.store(out, "Wordfall Records");
         } catch (IOException ignored) {
             // Non-fatal if disk write fails
         } finally {
