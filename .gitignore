@@ -1,0 +1,13 @@
+# Compiled Java class files
+out/
+*.class
+
+# Local high score records generated at runtime
+typing_defense_records.properties
+
+# IDE / OS metadata
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
